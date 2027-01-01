@@ -26,10 +26,3 @@
   <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="Kotlin" width="40" height="40" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="Android" width="40" height="40" />
 </p>
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=marcogallagher&show_icons=true&theme=tokyonight" alt="GitHub stats" />
-</p>
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=marcogallagher&layout=compact&theme=tokyonight" alt="Top languages" />
-</p>
